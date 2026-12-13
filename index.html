@@ -1,0 +1,631 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sri Selva Vinayagar Engineering and Fabrication Works</title>
+  <link rel="icon" type="image/png" href="logo.png" />
+  <meta
+    name="description"
+    content="Sri Selva Vinayagar Engineering and Fabrication Works in Ponneri, Tamil Nadu. Custom grill gates, safety grills, roofing sheds, railings, and structural steel fabrication."
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- 3D Animated Metal & Welding Background -->
+  <canvas id="weldingCanvas" aria-hidden="true"></canvas>
+  <div class="steel-vignette" aria-hidden="true"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#home" class="brand">
+        <span class="brand-logo-wrap">
+          <img src="logo.png" alt="Sri Selva Vinayagar Logo" class="brand-logo" />
+        </span>
+        <span class="brand-text">
+          <span class="brand-name">Sri Selva Vinayagar</span>
+          <span class="brand-sub">Engineering &amp; Fabrication Works</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#home" data-i18n="navHome">Home</a>
+        <a href="#services" data-i18n="navServices">Services</a>
+        <a href="#machinery" data-i18n="navMachinery">Machinery</a>
+        <a href="#estimator" data-i18n="navEstimator">Estimator</a>
+        <a href="#feedback" data-i18n="navFeedback">Feedback</a>
+        <a href="#about" data-i18n="navAbout">About</a>
+        <a href="#contact" data-i18n="navContact">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button type="button" class="mini-btn" id="langToggleBtn" aria-label="Switch language">
+          தமிழ்
+        </button>
+        <button class="cart-btn" id="openQuoteBtn" aria-label="Open quote list">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"></path>
+            <rect x="9" y="3" width="6" height="4" rx="1"></rect>
+            <path d="M9 12h6M9 16h4"></path>
+          </svg>
+          <span>Quote List</span>
+          <span class="cart-badge" id="quoteBadge">0</span>
+        </button>
+
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section with 3D Animated Shed Preparation -->
+    <section class="hero" id="home">
+      <div class="container hero-grid">
+        <div class="hero-text">
+          <span class="hero-pill">
+            <span class="weld-dot" aria-hidden="true"></span>
+            Ponneri, Tamil Nadu &bull; GST Registered
+          </span>
+          <h1 data-i18n="heroTitle">Precision Metal Fabrication &amp; Structural Steel Works</h1>
+          <p data-i18n="heroSubtitle">
+            <strong>Sri Selva Vinayagar Engineering and Fabrication Works</strong> builds heavy-duty
+            grill gates, safety grills, industrial roofing sheds, staircase railings, and
+            <strong>pedestrian &amp; riverbank safety railings undertaken on contract for government infrastructure in Chennai</strong>.
+          </p>
+          <div class="hero-buttons">
+            <a href="#services" class="btn btn-primary" data-i18n="heroBtnExplore">Explore Fabrication Works</a>
+            <a href="tel:+919941538240" class="btn btn-outline" data-i18n="heroBtnCall">Call 99415 38240</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <strong>Proprietor</strong>
+              <span>S. Dhananjeyan</span>
+            </div>
+            <div>
+              <strong>GSTIN / UIN</strong>
+              <span>33BVKPD3302E1ZA</span>
+            </div>
+            <div>
+              <strong>Service Area</strong>
+              <span>Ponneri &amp; Tamil Nadu</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Company & Contract Showcase Card -->
+        <div class="hero-card metal-panel">
+          <div class="showcase-header">
+            <span class="dot spark"></span>
+            <span class="dot arc"></span>
+            <span class="dot steel"></span>
+            <span class="showcase-title">Official Workshop &amp; Contract Profile</span>
+          </div>
+
+          <div class="showcase-body">
+            <div class="showcase-logo-ring">
+              <img src="logo.png" alt="Sri Selva Vinayagar Logo" class="showcase-logo" />
+            </div>
+            <div class="showcase-badge">Chennai Govt Contracts &amp; Custom Works</div>
+            <h3>Grill Gates, Sheds &amp; Public Safety Railings</h3>
+            <p>
+              Mild Steel (MS), Stainless Steel (SS), and GI fabrication—from residential gates and
+              roofing sheds to pedestrian &amp; riverbank guardrails undertaken on government contract.
+            </p>
+            <div class="showcase-highlights">
+              <div class="highlight-pill">Pedestrian &amp; River Guardrails</div>
+              <div class="highlight-pill">Grill Gates &amp; Shutters</div>
+              <div class="highlight-pill">Industrial Roof Sheds</div>
+              <div class="highlight-pill">Custom Arc &amp; MIG Welding</div>
+            </div>
+            <div class="showcase-contact">
+              <a href="mailto:ssvefw.office@zohomail.in">ssvefw.office@zohomail.in</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Strip -->
+    <section class="features">
+      <div class="container features-grid">
+        <div class="feature-item">
+          <div class="feature-icon">&#9874;</div>
+          <div>
+            <h3>Heavy-Duty Welding</h3>
+            <p>Arc &amp; MIG welds with clean grinding and anti-rust primer.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">&#128207;</div>
+          <div>
+            <h3>Exact Site Fitting</h3>
+            <p>Custom measurements for gates, trusses, and steel frames.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">&#128196;</div>
+          <div>
+            <h3>GST Compliant Billing</h3>
+            <p>Official invoices under GSTIN 33BVKPD3302E1ZA.</p>
+          </div>
+        </div>
+        <div class="feature-item">
+          <div class="feature-icon">&#9201;</div>
+          <div>
+            <h3>On-Time Erection</h3>
+            <p>Reliable fabrication, transport, and shed installation.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services & Fabrication Catalog -->
+    <section class="products-section" id="services">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag" data-i18n="servicesTag">Our Fabrication Works</span>
+            <h2 data-i18n="servicesTitle">Services &amp; Custom Metal Products</h2>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter fabrication works by category">
+            <button class="filter-btn active" data-category="all">All</button>
+            <button class="filter-btn" data-category="civic">Govt Contract Works</button>
+            <button class="filter-btn" data-category="gates">Gates &amp; Grills</button>
+            <button class="filter-btn" data-category="roofing">Roofing &amp; Sheds</button>
+            <button class="filter-btn" data-category="railings">Railings &amp; Stairs</button>
+            <button class="filter-btn" data-category="industrial">Industrial &amp; Welding</button>
+          </div>
+        </div>
+
+        <div class="carousel-toolbar">
+          <span class="carousel-counter" id="carouselCounter">Showing 1–3 of 9</span>
+          <div class="carousel-nav-group">
+            <button type="button" class="mini-btn" id="carouselAutoBtn" aria-pressed="true">
+              Auto-Slide: On
+            </button>
+            <button type="button" class="carousel-arrow" id="prevSlideBtn" aria-label="Previous products">
+              &#8249;
+            </button>
+            <button type="button" class="carousel-arrow" id="nextSlideBtn" aria-label="Next products">
+              &#8250;
+            </button>
+          </div>
+        </div>
+
+        <div class="carousel-viewport" id="carouselViewport">
+          <div class="carousel-track" id="servicesGrid">
+            <!-- Fabrication items are inserted dynamically by script.js -->
+          </div>
+        </div>
+
+        <div class="carousel-dots" id="carouselDots" aria-label="Carousel slide indicators"></div>
+      </div>
+    </section>
+
+    <!-- Advanced Workshop Machinery Section -->
+    <section class="machinery-section" id="machinery">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="section-tag" data-i18n="machTag">In-House Heavy Equipment</span>
+            <h2 data-i18n="machTitle">Advanced Fabrication Machinery</h2>
+          </div>
+          <p class="machinery-lead" data-i18n="machLead">
+            High-precision hydraulic folding, 25mm heavy plate cutting, and multi-station
+            ironworker punching &amp; shearing performed in our Ponneri workshop.
+          </p>
+        </div>
+
+        <div class="machinery-grid" id="machineryGrid">
+          <!-- Machine cards inserted dynamically by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Fabrication Size Estimator -->
+    <section class="estimator-section" id="estimator">
+      <div class="container">
+        <div class="estimator-box metal-panel">
+          <div class="estimator-intro">
+            <span class="section-tag" data-i18n="estTag">Measurement Helper</span>
+            <h2 data-i18n="estTitle">Quick Size &amp; Area Estimator</h2>
+            <p data-i18n="estDesc">
+              Enter your approximate gate, grill, or shed measurements in feet to calculate total
+              area and send the exact dimensions straight to our inquiry form.
+            </p>
+            <div class="estimator-result">
+              <div>
+                <span data-i18n="estAreaLabel">Estimated Area</span>
+                <strong id="estTotalSqft">60.0 Sq. Ft</strong>
+              </div>
+              <div>
+                <span data-i18n="estPerimeterLabel">Running Length</span>
+                <strong id="estRunningFt">32.0 Ft</strong>
+              </div>
+            </div>
+          </div>
+
+          <div class="estimator-form">
+            <div class="form-group">
+              <label for="estWorkType" data-i18n="estTypeLabel">Fabrication Work Type</label>
+              <select id="estWorkType">
+                <option value="MS Main Grill Gate">MS Main Grill Gate</option>
+                <option value="MS Collapsible Channel Gate">MS Collapsible Channel Gate</option>
+                <option value="Inside-Frame Window Safety Grill">Inside-Frame Window Safety Grill</option>
+                <option value="Window &amp; Balcony Safety Grills">Window &amp; Balcony Safety Grills</option>
+                <option value="Roofing Shed &amp; Truss Work">Roofing Shed &amp; Truss Work</option>
+                <option value="Pedestrian Walkway Safety Railings">Pedestrian Walkway Safety Railings</option>
+                <option value="Staircase &amp; Hand Railings">Staircase &amp; Hand Railings</option>
+              </select>
+            </div>
+            <div class="estimator-inputs">
+              <div class="form-group">
+                <label for="estWidth" data-i18n="estWidthLabel">Width / Length (ft)</label>
+                <input type="number" id="estWidth" min="1" step="0.5" value="10" />
+              </div>
+              <div class="form-group">
+                <label for="estHeight" data-i18n="estHeightLabel">Height / Span (ft)</label>
+                <input type="number" id="estHeight" min="1" step="0.5" value="6" />
+              </div>
+              <div class="form-group">
+                <label for="estQty" data-i18n="estQtyLabel">Units / Qty</label>
+                <input type="number" id="estQty" min="1" step="1" value="1" />
+              </div>
+            </div>
+            <button type="button" class="btn btn-primary btn-full" id="applyEstimateBtn" data-i18n="estSendBtn">
+              Send Dimensions to Inquiry Form
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-card">
+          <span class="section-tag">About Our Workshop</span>
+          <h2>Sri Selva Vinayagar Engineering and Fabrication Works</h2>
+          <p>
+            Led by Proprietor <strong>S. Dhananjeyan</strong> in Thiruvayarpadi, Ponneri, we deliver
+            dependable engineering and metal fabrication services for residential buildings,
+            commercial shops, industrial units, and <strong>government contract projects undertaken across Chennai &amp; Tamil Nadu</strong>.
+          </p>
+          <ul class="about-list">
+            <li>Government contract works in Chennai for pedestrian walkway safety, roadside guardrails &amp; river/canal barriers</li>
+            <li>Custom designs for modern &amp; traditional grill gates</li>
+            <li>Quality Mild Steel (MS), GI sheets, and Stainless Steel (SS)</li>
+            <li>Transparent quotes and GST-compliant business invoicing</li>
+            <li>Complete fabrication, delivery, and on-site erection</li>
+          </ul>
+        </div>
+
+        <div class="business-card metal-panel">
+          <div class="business-card-header">
+            <span class="brand-logo-wrap small">
+              <img src="logo.png" alt="Sri Selva Vinayagar Logo" class="brand-logo" />
+            </span>
+            <h3>Registered Business Details</h3>
+          </div>
+          <dl class="details-table">
+            <div>
+              <dt>Company Name</dt>
+              <dd>SRI SELVA VINAYAGAR ENGINEERING AND FABRICATION WORKS</dd>
+            </div>
+            <div>
+              <dt>Proprietor Name</dt>
+              <dd>S DHANANJEYAN</dd>
+            </div>
+            <div>
+              <dt>GSTIN / UIN</dt>
+              <dd>33BVKPD3302E1ZA</dd>
+            </div>
+            <div>
+              <dt>State &amp; Code</dt>
+              <dd>TAMIL NADU (Code: 33)</dd>
+            </div>
+            <div>
+              <dt>Pin Code</dt>
+              <dd>601204</dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-info">
+          <span class="section-tag" data-i18n="contactTag">Get In Touch</span>
+          <h2 data-i18n="contactTitle">Visit Our Workshop or Request a Free Quote</h2>
+          <p data-i18n="contactDesc">
+            Need a new grill gate, safety grill, roofing shed, or custom engineering work?
+            Call, WhatsApp, or send us your inquiry directly below.
+          </p>
+
+          <div class="info-list">
+            <div class="info-item">
+              <strong>Workshop Address</strong>
+              <span>
+                SF No 449/36, Balaji Nagar, Pulicat Main Road,<br />
+                Thiruvayarpadi, Ponneri – 601204,<br />
+                Tamil Nadu (State Code: 33)
+              </span>
+              <a
+                href="https://www.google.com/maps/search/?api=1&query=Balaji+Nagar+Pulicat+Main+Road+Thiruvayarpadi+Ponneri+601204"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="map-link"
+              >
+                Open in Google Maps &rarr;
+              </a>
+            </div>
+            <div class="info-item">
+              <strong>Phone / WhatsApp</strong>
+              <a href="tel:+919941538240" class="info-link">+91 99415 38240</a>
+            </div>
+            <div class="info-item">
+              <strong>Email ID</strong>
+              <a href="mailto:ssvefw.office@zohomail.in" class="info-link">ssvefw.office@zohomail.in</a>
+            </div>
+            <div class="info-item">
+              <strong>GSTIN / UIN</strong>
+              <span>33BVKPD3302E1ZA</span>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form metal-panel" id="contactForm">
+          <h3>Send a Fabrication Inquiry</h3>
+          <div class="form-group">
+            <label for="customerName">Your Name</label>
+            <input type="text" id="customerName" placeholder="Enter your name" required />
+          </div>
+          <div class="form-group">
+            <label for="customerPhone">Phone Number</label>
+            <input type="tel" id="customerPhone" placeholder="+91 98765 43210" required />
+          </div>
+          <div class="form-group">
+            <label for="customerWork">Work Type / Requirements</label>
+            <textarea
+              id="customerWork"
+              rows="4"
+              placeholder="Example: Main grill gate (10ft x 6ft), 4 window grills, or shed work..."
+              required
+            ></textarea>
+          </div>
+          <div class="form-actions">
+            <button type="submit" class="btn btn-primary btn-full">
+              Prepare &amp; Send Inquiry
+            </button>
+          </div>
+
+          <!-- Reliable Multi-Channel Send Panel -->
+          <div class="send-options" id="sendOptions">
+            <p class="send-hint" id="sendHint">
+              Choose how you'd like to send your inquiry immediately:
+            </p>
+            <div class="send-btn-grid">
+              <a
+                href="mailto:ssvefw.office@zohomail.in?subject=Fabrication%20Quote%20Request"
+                class="btn btn-outline btn-sm"
+                id="mailtoSendBtn"
+              >
+                Email App
+              </a>
+              <a
+                href="https://mail.google.com/mail/?view=cm&fs=1&to=ssvefw.office@zohomail.in&su=Fabrication%20Quote%20Request"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-sm"
+                id="gmailSendBtn"
+              >
+                Send via Gmail
+              </a>
+              <a
+                href="https://wa.me/919941538240?text=Hello%2C%20I%20would%20like%20a%20fabrication%20quote."
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-whatsapp btn-sm"
+                id="whatsappSendBtn"
+              >
+                Send on WhatsApp
+              </a>
+              <button type="button" class="btn btn-outline btn-sm" id="copyInquiryBtn">
+                Copy Message
+              </button>
+            </div>
+          </div>
+
+          <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Customer Feedback & Reach Out Section -->
+    <section class="feedback-section" id="feedback">
+      <div class="container feedback-grid">
+        <div class="feedback-board">
+          <span class="section-tag" data-i18n="fbTag">Customer Feedback</span>
+          <h2 data-i18n="fbTitle">Share Your Experience &amp; Reach Out</h2>
+          <p data-i18n="fbDesc">
+            Have we completed a grill gate, shed, or safety railing work for you? Leave your
+            feedback or reach out to our team directly.
+          </p>
+
+          <div class="feedback-summary" id="feedbackSummary">
+            <strong>Customer Reviews</strong>
+            <span>Be the first to share your feedback below</span>
+          </div>
+
+          <div class="feedback-list" id="feedbackList">
+            <!-- Submitted feedback cards appear here -->
+          </div>
+        </div>
+
+        <form class="feedback-form metal-panel" id="feedbackForm">
+          <h3 data-i18n="fbFormTitle">Leave Feedback / Reach Out</h3>
+
+          <div class="form-group">
+            <label data-i18n="fbRatingLabel">Your Rating</label>
+            <div class="star-picker" id="starPicker" role="group" aria-label="Select rating">
+              <button type="button" class="star-btn active" data-rating="1" aria-label="1 star">&#9733;</button>
+              <button type="button" class="star-btn active" data-rating="2" aria-label="2 stars">&#9733;</button>
+              <button type="button" class="star-btn active" data-rating="3" aria-label="3 stars">&#9733;</button>
+              <button type="button" class="star-btn active" data-rating="4" aria-label="4 stars">&#9733;</button>
+              <button type="button" class="star-btn active" data-rating="5" aria-label="5 stars">&#9733;</button>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="fbName" data-i18n="fbNameLabel">Your Name</label>
+            <input type="text" id="fbName" placeholder="Enter your name" required />
+          </div>
+
+          <div class="form-group">
+            <label for="fbPlace" data-i18n="fbPlaceLabel">Location / Work Type</label>
+            <input type="text" id="fbPlace" placeholder="e.g., Ponneri - Main Grill Gate" required />
+          </div>
+
+          <div class="form-group">
+            <label for="fbMessage" data-i18n="fbMsgLabel">Your Feedback or Reach-Out Message</label>
+            <textarea
+              id="fbMessage"
+              rows="3"
+              placeholder="Tell us about our work quality or how we can help you..."
+              required
+            ></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-full" data-i18n="fbSubmitBtn">
+            Post Feedback &amp; Prepare Reach Out
+          </button>
+
+          <div class="send-btn-grid feedback-reach-actions">
+            <a
+              href="https://wa.me/919941538240?text=Hello%20Sri%20Selva%20Vinayagar%20Works%2C%20I%20would%20like%20to%20share%20feedback."
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-whatsapp btn-sm"
+              id="fbWhatsappBtn"
+            >
+              Send via WhatsApp
+            </a>
+            <a
+              href="mailto:ssvefw.office@zohomail.in?subject=Customer%20Feedback"
+              class="btn btn-outline btn-sm"
+              id="fbEmailBtn"
+            >
+              Send via Email
+            </a>
+          </div>
+          <p class="form-status" id="fbStatus" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-content">
+      <p>
+        &copy; <span id="year"></span> Sri Selva Vinayagar Engineering and Fabrication Works.
+        All rights reserved.
+      </p>
+      <div class="footer-links">
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#machinery">Machinery</a>
+        <a href="#estimator">Estimator</a>
+        <a href="#feedback">Feedback</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Slide-Over Quote Request Drawer -->
+  <div class="cart-overlay" id="quoteOverlay"></div>
+  <aside class="cart-drawer" id="quoteDrawer" aria-label="Selected Works for Quote">
+    <div class="cart-header">
+      <h2>Your Quote List</h2>
+      <button class="close-cart" id="closeQuoteBtn" aria-label="Close quote list">&times;</button>
+    </div>
+
+    <div class="cart-items" id="quoteItems">
+      <!-- Selected fabrication items inserted by script.js -->
+    </div>
+
+    <div class="cart-footer">
+      <div class="summary-row">
+        <span>Selected Services</span>
+        <span id="quoteCountSummary">0 items</span>
+      </div>
+      <div class="summary-row total">
+        <span>Estimate Mode</span>
+        <span>Custom Measurement</span>
+      </div>
+      <button class="btn btn-primary btn-full" id="sendToFormBtn">
+        Use in Inquiry Form
+      </button>
+      <p class="checkout-message" id="quoteMessage" role="status" aria-live="polite"></p>
+    </div>
+  </aside>
+
+  <!-- Full-Screen Photo Lightbox -->
+  <div class="lightbox-overlay" id="photoLightbox" aria-hidden="true">
+    <div class="lightbox-dialog metal-panel" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle">
+      <button type="button" class="close-lightbox" id="closeLightboxBtn" aria-label="Close photo preview">
+        &times;
+      </button>
+      <div class="lightbox-media">
+        <img src="" alt="" id="lightboxImg" />
+      </div>
+      <div class="lightbox-body">
+        <span class="product-category" id="lightboxCategory"></span>
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDesc"></p>
+        <div class="lightbox-actions">
+          <button type="button" class="btn btn-primary btn-sm" id="lightboxAddQuoteBtn">
+            Add to Quote
+          </button>
+          <a
+            href="https://wa.me/919941538240"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-whatsapp btn-sm"
+            id="lightboxWhatsappBtn"
+          >
+            Ask on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Floating WhatsApp Quick Chat Button -->
+  <a
+    href="https://wa.me/919941538240?text=Hello%20Sri%20Selva%20Vinayagar%20Engineering%20%26%20Fabrication%20Works%2C%20I%20would%20like%20to%20enquire."
+    target="_blank"
+    rel="noopener noreferrer"
+    class="floating-whatsapp"
+    aria-label="Chat on WhatsApp"
+  >
+    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M20.52 3.48A11.86 11.86 0 0 0 12.06 0C5.47 0 .12 5.35.12 11.94c0 2.1.55 4.16 1.6 5.97L0 24l6.26-1.64a11.9 11.9 0 0 0 5.8 1.48h.01c6.59 0 11.93-5.35 11.93-11.94 0-3.19-1.24-6.18-3.48-8.42zM12.07 21.82h-.01a9.9 9.9 0 0 1-5.04-1.38l-.36-.21-3.71.97.99-3.62-.24-.37a9.87 9.87 0 0 1-1.52-5.27c0-5.46 4.44-9.9 9.9-9.9 2.64 0 5.12 1.03 6.99 2.9a9.83 9.83 0 0 1 2.9 7c0 5.46-4.44 9.9-9.9 9.9zm5.43-7.42c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.06 2.88 1.21 3.08c.15.2 2.09 3.19 5.06 4.47.71.31 1.26.49 1.69.63.71.23 1.35.2 1.86.12.57-.08 1.76-.72 2.01-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+    </svg>
+    <span>WhatsApp</span>
+  </a>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
