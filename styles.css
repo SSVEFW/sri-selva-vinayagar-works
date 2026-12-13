@@ -546,6 +546,48 @@ a {
 }
 
 /* =========================================
+   Service & Handover Modes
+   ========================================= */
+.modes-section {
+  padding: 4rem 0 0;
+}
+
+.modes-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1.4rem;
+}
+
+.mode-card {
+  border-radius: var(--radius);
+  padding: 1.5rem;
+  border-top: 2px solid rgba(56, 189, 248, 0.45);
+}
+
+.mode-num {
+  display: inline-block;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  color: var(--spark-gold);
+  background: rgba(249, 115, 22, 0.14);
+  border: 1px solid rgba(249, 115, 22, 0.35);
+  padding: 0.22rem 0.6rem;
+  border-radius: 999px;
+  margin-bottom: 0.75rem;
+}
+
+.mode-card h3 {
+  font-size: 1.06rem;
+  margin-bottom: 0.5rem;
+}
+
+.mode-card p {
+  font-size: 0.9rem;
+  color: var(--text-muted);
+}
+
+/* =========================================
    Services & Fabrication Grid
    ========================================= */
 .products-section {
@@ -1600,7 +1642,8 @@ a {
   .estimator-box,
   .about-grid,
   .contact-grid,
-  .feedback-grid {
+  .feedback-grid,
+  .modes-grid {
     grid-template-columns: 1fr;
   }
 
