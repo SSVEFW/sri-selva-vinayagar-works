@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ssvefw.github.io/sri-selva-vinayagar-works/sitemap.xml
